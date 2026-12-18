@@ -7,7 +7,6 @@
     <color name="stream_text">#FFFFFF</color>
     <color name="stream_background">#000000</color>
     <color name="stream_overlay_background">#99000000</color>
-    <color name="stream_material_button_icon_tint">#FFFFFF</color>
 
     <color name="floating_action_button_speed_dial_background">#242424</color>
     <color name="floating_action_button_speed_dial_tint">#FF7900</color>
