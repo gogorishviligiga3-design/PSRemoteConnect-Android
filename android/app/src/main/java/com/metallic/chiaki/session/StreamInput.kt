@@ -202,7 +202,7 @@ class StreamInput(val context: Context, val preferences: Preferences)
 					ControllerState.BUTTON_DPAD_UP).inv() or
 					dpadButtons
 		}
-		//Log.i("StreamSession", "motionEvent => $motionControllerState")
+		Log.i("StreamSession", "motionEvent => $motionControllerState")
 		controllerStateUpdated()
 		return true
 	}
