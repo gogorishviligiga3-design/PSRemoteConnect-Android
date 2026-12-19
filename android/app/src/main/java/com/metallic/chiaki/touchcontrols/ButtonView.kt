@@ -75,7 +75,7 @@ class ButtonView @JvmOverloads constructor(
 	}
 
 	override fun onTouchEvent(event: MotionEvent): Boolean
-	{
+	{Log.d("DualStreamTouch", "Button touch: ${event.actionMasked}")
 		when(event.actionMasked)
 		{
 			MotionEvent.ACTION_DOWN, MotionEvent.ACTION_POINTER_DOWN -> {
