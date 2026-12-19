@@ -2,6 +2,7 @@ package com.metallic.chiaki.session
 
 import android.content.Context
 import android.hardware.*
+import android.util.Log
 import android.view.*
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleObserver
@@ -122,7 +123,7 @@ class StreamInput(val context: Context, val preferences: Preferences)
 
 	fun dispatchKeyEvent(event: KeyEvent): Boolean
 	{
-		//Log.i("StreamSession", "key event $event")
+		Log.i("StreamSession", "key event $event")
 		if(event.action != KeyEvent.ACTION_DOWN && event.action != KeyEvent.ACTION_UP)
 			return false
 
