@@ -56,6 +56,9 @@ class StreamActivity : AppCompatActivity()
 	private val uiVisibilityHandler = Handler(Looper.getMainLooper())
 override fun dispatchTouchEvent(ev: android.view.MotionEvent): Boolean {
     android.util.Log.d("DualStreamTouch", "Activity touch: ${ev.actionMasked}")
+    if (ev.actionMasked == android.view.MotionEvent.ACTION_POINTER_DOWN && ev.pointerCount == 3) {
+        showOverlay()
+    }
     return super.dispatchTouchEvent(ev)
 }
 	override fun onCreate(savedInstanceState: Bundle?)
