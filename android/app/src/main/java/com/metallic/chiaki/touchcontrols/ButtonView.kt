@@ -6,6 +6,7 @@ import android.content.Context
 import android.graphics.Canvas
 import android.graphics.drawable.Drawable
 import android.util.AttributeSet
+import android.util.Log
 import android.view.MotionEvent
 import android.view.View
 import com.metallic.chiaki.R
@@ -64,6 +65,11 @@ class ButtonView @JvmOverloads constructor(
 
     override fun onTouchEvent(event: MotionEvent): Boolean
     {
+        Log.d(
+            "DualStreamTouch",
+            "ButtonView touch: action=${event.actionMasked}, x=${event.x}, y=${event.y}"
+        )
+
         when (event.actionMasked)
         {
             MotionEvent.ACTION_DOWN,
